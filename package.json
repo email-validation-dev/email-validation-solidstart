@@ -1,6 +1,6 @@
 {
   "name": "@email-validation/solidstart",
-  "version": "1.1.8",
+  "version": "1.1.9",
   "description": "A server-only helper for SolidStart server functions, actions and queries that checks an email address can receive mail, with the email-validation.org API.",
   "keywords": [
     "solidstart",
