@@ -2,6 +2,11 @@
 
 All notable changes to `@email-validation/solidstart`. Semantic Versioning.
 
+## [1.1.10] - 2027-01-01
+
+- The instructions in the download now install the package from npm. No change in the code. Please update to
+  1.1.10.
+
 ## [1.1.9] - 2026-12-31
 
 - Built with the types of our JavaScript SDK 1.3.2. No change in the code.
